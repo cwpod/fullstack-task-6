@@ -1,0 +1,240 @@
+{
+  "origin": "https://cwpod.github.io",
+  "startedAt": "2026-12-03T12:30:28.963Z",
+  "finishedAt": "2026-12-03T12:30:38.806Z",
+  "groups": [
+    {
+      "width": 1440,
+      "variant": "desktop-css",
+      "label": "Десктоп + CSS",
+      "n": 5,
+      "domContentLoaded": 82.5,
+      "load": 93.70000004768372,
+      "stylesReady": 91.39999997615814,
+      "resourcesReady": 104.29999995231628,
+      "rendered": 124.09999990463257,
+      "min": 107.39999997615814,
+      "max": 359.60000002384186,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    },
+    {
+      "width": 1440,
+      "variant": "adaptive-css",
+      "label": "Адаптив + CSS",
+      "n": 5,
+      "domContentLoaded": 59,
+      "load": 68.20000004768372,
+      "stylesReady": 68.10000002384186,
+      "resourcesReady": 81,
+      "rendered": 109.70000004768372,
+      "min": 109.29999995231628,
+      "max": 177.89999997615814,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    },
+    {
+      "width": 1440,
+      "variant": "desktop-less",
+      "label": "Десктоп + Less",
+      "n": 5,
+      "domContentLoaded": 64.20000004768372,
+      "load": 68.90000009536743,
+      "stylesReady": 102.40000009536743,
+      "resourcesReady": 117.10000002384186,
+      "rendered": 142.70000004768372,
+      "min": 125.60000002384186,
+      "max": 160.39999997615814,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    },
+    {
+      "width": 1440,
+      "variant": "adaptive-less",
+      "label": "Адаптив + Less",
+      "n": 5,
+      "domContentLoaded": 67.80000007152557,
+      "load": 72.39999997615814,
+      "stylesReady": 102.10000002384186,
+      "resourcesReady": 120.70000004768372,
+      "rendered": 141.69999992847443,
+      "min": 124.60000002384186,
+      "max": 176.5,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    },
+    {
+      "width": 390,
+      "variant": "desktop-css",
+      "label": "Десктоп + CSS",
+      "n": 5,
+      "domContentLoaded": 89.60000002384186,
+      "load": 101.10000002384186,
+      "stylesReady": 100.89999997615814,
+      "resourcesReady": 114.39999997615814,
+      "rendered": 139.79999995231628,
+      "min": 122.69999992847443,
+      "max": 157.39999997615814,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    },
+    {
+      "width": 390,
+      "variant": "adaptive-css",
+      "label": "Адаптив + CSS",
+      "n": 5,
+      "domContentLoaded": 87.10000002384186,
+      "load": 98.39999997615814,
+      "stylesReady": 97.89999997615814,
+      "resourcesReady": 112,
+      "rendered": 139.89999997615814,
+      "min": 103.89999997615814,
+      "max": 141.60000002384186,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    },
+    {
+      "width": 390,
+      "variant": "desktop-less",
+      "label": "Десктоп + Less",
+      "n": 5,
+      "domContentLoaded": 82.20000004768372,
+      "load": 86.60000002384186,
+      "stylesReady": 117.10000002384186,
+      "resourcesReady": 131.70000004768372,
+      "rendered": 157.70000004768372,
+      "min": 141.10000002384186,
+      "max": 193.70000004768372,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    },
+    {
+      "width": 390,
+      "variant": "adaptive-less",
+      "label": "Адаптив + Less",
+      "n": 5,
+      "domContentLoaded": 88,
+      "load": 90.20000004768372,
+      "stylesReady": 133.60000002384186,
+      "resourcesReady": 150.10000002384186,
+      "rendered": 172.29999995231628,
+      "min": 167.5,
+      "max": 306.1999999284744,
+      "firstContentfulPaint": null,
+      "networkTransferBytes": 0
+    }
+  ],
+  "contrasts": [
+    {
+      "width": 1440,
+      "comparison": "Десктоп + Less − Десктоп + CSS",
+      "deltaDom": -18.299999952316284,
+      "deltaLoad": -24.799999952316284,
+      "deltaRendered": 18.600000143051147,
+      "percentRendered": 14.987913100197204
+    },
+    {
+      "width": 1440,
+      "comparison": "Адаптив + Less − Адаптив + CSS",
+      "deltaDom": 8.800000071525574,
+      "deltaLoad": 4.199999928474426,
+      "deltaRendered": 31.99999988079071,
+      "percentRendered": 29.17046478293632
+    },
+    {
+      "width": 1440,
+      "comparison": "Адаптив + CSS − Десктоп + CSS",
+      "deltaDom": -23.5,
+      "deltaLoad": -25.5,
+      "deltaRendered": -14.399999856948853,
+      "percentRendered": -11.603545421446293
+    },
+    {
+      "width": 1440,
+      "comparison": "Адаптив + Less − Десктоп + Less",
+      "deltaDom": 3.600000023841858,
+      "deltaLoad": 3.4999998807907104,
+      "deltaRendered": -1.0000001192092896,
+      "percentRendered": -0.7007709312369603
+    },
+    {
+      "width": 390,
+      "comparison": "Десктоп + Less − Десктоп + CSS",
+      "deltaDom": -7.399999976158142,
+      "deltaLoad": -14.5,
+      "deltaRendered": 17.90000009536743,
+      "percentRendered": 12.80400579504497
+    },
+    {
+      "width": 390,
+      "comparison": "Адаптив + Less − Адаптив + CSS",
+      "deltaDom": 0.8999999761581421,
+      "deltaLoad": -8.199999928474426,
+      "deltaRendered": 32.39999997615814,
+      "percentRendered": 23.159399558026994
+    },
+    {
+      "width": 390,
+      "comparison": "Адаптив + CSS − Десктоп + CSS",
+      "deltaDom": -2.5,
+      "deltaLoad": -2.700000047683716,
+      "deltaRendered": 0.10000002384185791,
+      "percentRendered": 0.07153077530470675
+    },
+    {
+      "width": 390,
+      "comparison": "Адаптив + Less − Десктоп + Less",
+      "deltaDom": 5.799999952316284,
+      "deltaLoad": 3.600000023841858,
+      "deltaRendered": 14.599999904632568,
+      "percentRendered": 9.258084908191488
+    }
+  ],
+  "build": {
+    "compiler": "Less 4.2.2",
+    "math": "always",
+    "variants": {
+      "desktop-css": {
+        "path": "desktop-css.html",
+        "htmlSha256": "75c0339f8ecdabe791e120cc826ced9851fb58c9b3540f5fc9d96f755aa94137",
+        "layout": "desktop",
+        "engine": "css"
+      },
+      "desktop-less": {
+        "path": "desktop-less.html",
+        "htmlSha256": "1853bf4950df6093f6977d7828f509fa87a2a4e7d2b3e98260cc3e7c62fa572f",
+        "layout": "desktop",
+        "engine": "less"
+      },
+      "adaptive-css": {
+        "path": "adaptive-css.html",
+        "htmlSha256": "c466ad0d78a63737fa684e6adb333cffd794f3b0ad81b12effb0e0d6beb88d8c",
+        "layout": "adaptive",
+        "engine": "css"
+      },
+      "adaptive-less": {
+        "path": "adaptive-less.html",
+        "htmlSha256": "cd4fbfe88d47d31ba47b3273796aa69c934b8393b28123f15d2754ea4ecb2fdc",
+        "layout": "adaptive",
+        "engine": "less"
+      }
+    },
+    "assetsShared": true,
+    "imageLoading": "eager in all variants",
+    "generatedAt": "2026-12-03T12:22:30.111Z",
+    "desktop": {
+      "lessBytes": 11832,
+      "cssBytes": 13699,
+      "lessSha256": "09ab05ba8738db6bf66f72de485bdbf038f6bb5ab06304a6f6a2854f245db5bb",
+      "cssSha256": "c221ea42ac309d5593daeec0eb6cabdbd6c58eb068078a7a90b0f5e2a87f1c9e"
+    },
+    "adaptive": {
+      "lessBytes": 18763,
+      "cssBytes": 21516,
+      "lessSha256": "b26a91bb38e1bd6db12038883dd1f3547d3e9d403307289f6982574318529013",
+      "cssSha256": "abdf35eaf7ff8302b9508cffa192b268d1d1ed9160078a25ff970a017f5fd3ab"
+    },
+    "runtimeBytes": 152650,
+    "layout": "flat GitHub Pages package"
+  }
+}

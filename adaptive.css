@@ -1,0 +1,1225 @@
+@font-face {
+  font-family: Dosis;
+  src: url('dosis-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url('open-sans-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url('open-sans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font: 14px/1.75 'Open Sans', Arial, sans-serif;
+  color: #202020;
+  background: #fff;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+button,
+a,
+input,
+textarea {
+  outline-offset: 5px;
+}
+button:focus,
+a:focus,
+input:focus,
+textarea:focus {
+  outline: 2px solid #648e90;
+}
+button {
+  cursor: pointer;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+p {
+  margin: 0 0 20px;
+  color: #798285;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 400;
+}
+h3 {
+  font-size: 23px;
+  line-height: 1.5;
+}
+section {
+  scroll-margin-top: 20px;
+}
+.container {
+  width: 1200px;
+  max-width: calc(100% - 48px);
+  margin: 0 auto;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  left: -10000px;
+  border: 0;
+}
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  left: 20px;
+  top: -100px;
+  padding: 10px 20px;
+  background: white;
+}
+.skip-link:focus {
+  top: 10px;
+}
+.section-heading {
+  text-align: center;
+}
+.section-heading h2 {
+  display: inline-block;
+  position: relative;
+  font: 50px/1.25 Dosis, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  padding: 0 20px;
+}
+.section-heading h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 51%;
+  height: 1px;
+  background: #4b4b4b;
+}
+.section-heading > p {
+  max-width: 880px;
+  margin: 36px auto 0;
+  letter-spacing: 1.6px;
+}
+.meta {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+.meta time,
+.meta .year {
+  display: block;
+  padding: 0 0 7px;
+  border-bottom: 1px solid #202020;
+  color: #777;
+}
+.meta strong {
+  display: block;
+  padding-top: 6px;
+  font-weight: 700;
+}
+.outline-button {
+  display: inline-block;
+  padding: 16px 30px;
+  border: 1px solid #bbb;
+  font-weight: 700;
+  color: #111;
+  background: transparent;
+  min-width: 196px;
+  text-align: center;
+  line-height: 24px;
+}
+.outline-button:hover {
+  background: #e8eeee;
+  border-color: #667f80;
+}
+.hero {
+  position: relative;
+  height: 53.1vw;
+  min-height: 560px;
+  max-height: 1062px;
+  background: url('hero.jpg') center top / cover no-repeat;
+}
+.hero .hero-brand {
+  position: absolute;
+  top: 20.62%;
+  left: 50%;
+  width: 21.3%;
+  max-width: 426px;
+  min-width: 230px;
+  transform: translateX(-50%);
+}
+.site-nav {
+  background: rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 62px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  display: block;
+  padding: 13px 0 10px;
+  font: 17px/1.8 Dosis, sans-serif;
+  letter-spacing: 2px;
+  color: #666;
+  text-transform: uppercase;
+  border-bottom: 2px solid transparent;
+}
+.nav-links a:hover,
+.nav-links a[aria-current] {
+  border-bottom-color: #222;
+  color: #222;
+}
+.menu-toggle {
+  display: none;
+}
+.menu-toggle[hidden] {
+  display: none;
+}
+.discography {
+  min-height: 1843px;
+  padding-top: 55px;
+  background: url('discography.jpg') center bottom / 2000px auto no-repeat;
+}
+.discography .section-heading h2 {
+  color: #8b6c5e;
+}
+.discography .section-heading > p {
+  max-width: 740px;
+}
+.albums {
+  margin-top: 145px;
+}
+.album {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  margin-bottom: 75px;
+}
+.album .meta {
+  flex: 0 0 42%;
+  padding-top: 25px;
+}
+.album .album-copy {
+  flex: 1;
+  min-width: 0;
+}
+.album h3 {
+  margin-bottom: 15px;
+}
+.album p {
+  color: #aaa;
+}
+.album .album-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 196px;
+  height: 56px;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: url('album-1.jpg') center / cover;
+}
+.album .album-play:hover {
+  box-shadow: 0 0 0 2px #798285;
+}
+.album:nth-child(2) .album-play {
+  background-image: url('album-2.jpg');
+  color: #111;
+}
+.album:nth-child(3) .album-play {
+  background-image: url('album-3.jpg');
+  color: #111;
+  margin-top: 55px;
+}
+.concerts {
+  padding-top: 155px;
+}
+.concerts .section-heading h2 {
+  color: #7aa5a5;
+}
+.tour-banner {
+  min-height: 980px;
+  margin-top: 111px;
+  background: url('tour.jpg') center bottom / cover no-repeat;
+}
+.tour-banner .tour-copy {
+  max-width: 670px;
+  padding-top: 350px;
+}
+.tour-banner .meta {
+  max-width: 395px;
+  margin-bottom: 65px;
+}
+.tour-banner h3 {
+  margin-bottom: 12px;
+}
+.tour-banner .outline-button {
+  margin-top: 15px;
+}
+.compositions {
+  padding-top: 150px;
+  padding-bottom: 160px;
+}
+.compositions .section-heading > p {
+  max-width: 720px;
+}
+.composition-list {
+  margin-top: 155px;
+}
+.composition {
+  display: flex;
+  align-items: stretch;
+  min-height: 422px;
+  margin-bottom: 54px;
+}
+.composition:last-child {
+  margin-bottom: 0;
+}
+.composition .composition-copy {
+  width: 50%;
+  background: #f4f7f7;
+  padding: 34px 36px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  position: relative;
+}
+.composition .composition-copy::after {
+  content: '';
+  position: absolute;
+  top: 49%;
+  right: -16px;
+  z-index: 1;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 16px solid #f4f7f7;
+}
+.composition .meta {
+  width: 80%;
+  margin-bottom: 32px;
+}
+.composition h3 {
+  line-height: 1.25;
+  margin-bottom: 30px;
+}
+.composition p {
+  margin-bottom: 30px;
+}
+.composition .composition-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  width: 100%;
+  margin-top: auto;
+}
+.composition .outline-button {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.composition .stats {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 11px;
+  color: #999;
+}
+.composition .video-preview {
+  display: block;
+  width: 50%;
+  position: relative;
+  background: #303c45;
+  overflow: hidden;
+}
+.composition .video-preview > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.composition .video-preview:hover .video-play {
+  background: #fff;
+  color: #222;
+}
+.composition .video-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  bottom: 22px;
+  left: 30px;
+  right: 30px;
+  color: white;
+}
+.composition .video-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  font-size: 13px;
+}
+.composition .video-line {
+  flex: 1;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.65);
+}
+.composition .video-duration {
+  font-size: 11px;
+}
+.composition.reverse {
+  flex-direction: row-reverse;
+}
+.composition.reverse .composition-copy::after {
+  left: -16px;
+  right: auto;
+  border-left: 0;
+  border-right: 16px solid #f4f7f7;
+}
+.story-slider {
+  background: url('quote.jpg') center / cover no-repeat;
+  min-height: 642px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 90px 90px;
+}
+.story-slider .story-inner {
+  max-width: 900px;
+  text-align: center;
+}
+.story-slider .story-note {
+  width: 25px;
+  height: 29px;
+  margin: 0 auto 40px;
+}
+.story-slider h2 {
+  font: 20px/1.7 Dosis, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+}
+.story-slider p {
+  max-width: 550px;
+  margin: 32px auto 0;
+  color: #aaa;
+}
+.story-slider .story-era {
+  margin-top: 48px;
+  color: #888;
+}
+.story-slider .slider-arrow {
+  position: absolute;
+  top: 45%;
+  border: 0;
+  width: 48px;
+  height: 82px;
+  color: #111;
+  background: #fff;
+  font-size: 28px;
+}
+.story-slider .previous {
+  left: 0;
+  border-radius: 0 45% 45% 0;
+}
+.story-slider .next {
+  right: 0;
+  border-radius: 45% 0 0 45%;
+}
+.story-slider .slider-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 60px;
+}
+.story-slider .slider-dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: #fff;
+}
+.story-slider .slider-dot[aria-pressed='true'] {
+  background: transparent;
+}
+.tracks {
+  padding-top: 163px;
+  padding-bottom: 120px;
+}
+.track-list {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 26px 24px;
+}
+.track {
+  flex: 0 0 calc((100% - 48px) / 3);
+  min-height: 425px;
+  position: relative;
+  overflow: hidden;
+  padding: 34px 34px 44px;
+  background: #f0f2f1;
+}
+.track .track-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.22;
+}
+.track .track-content {
+  position: relative;
+  z-index: 1;
+}
+.track .meta {
+  margin-bottom: 34px;
+}
+.track .meta strong {
+  color: #fff;
+}
+.track h3 {
+  font-size: 23px;
+  line-height: 1.25;
+  margin-bottom: 28px;
+}
+.track p {
+  margin: 0;
+  max-height: 168px;
+  overflow: hidden;
+}
+.track .track-number {
+  position: absolute;
+  bottom: -27px;
+  right: 15px;
+  font-weight: 700;
+  font-size: 82px;
+  color: rgba(0, 0, 0, 0.16);
+  line-height: 1;
+}
+.events {
+  min-height: 1203px;
+  padding-top: 210px;
+  background: url('events.jpg') center bottom / cover no-repeat;
+}
+.events .events-copy {
+  width: 50%;
+  margin-left: auto;
+}
+.events .section-heading {
+  text-align: left;
+  margin-bottom: 100px;
+}
+.events .section-heading h2 {
+  color: #537e84;
+  padding-left: 0;
+  white-space: nowrap;
+}
+.event {
+  max-width: 550px;
+}
+.event h3 {
+  display: inline-block;
+  border-bottom: 1px solid #111;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+.event p {
+  margin: 0;
+}
+.event time {
+  display: block;
+  font-weight: 700;
+  color: #666;
+  font-size: 12px;
+  margin-top: 16px;
+}
+.event time::before {
+  content: '';
+  display: block;
+  height: 50px;
+  width: 1px;
+  background: #333;
+  margin: 0 0 8px 35px;
+}
+.event + .event::before {
+  content: '';
+  display: block;
+  height: 165px;
+  width: 1px;
+  background: #333;
+  margin: 18px 0 18px 35px;
+}
+.history {
+  min-height: 1250px;
+  padding-top: 145px;
+  background: url('history.jpg') center bottom / 2000px auto no-repeat;
+}
+.history .section-heading > p {
+  max-width: 820px;
+}
+.timeline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin: 180px auto 0;
+  max-width: 2000px;
+}
+.timeline-item {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  text-align: center;
+}
+.timeline-item::before,
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  top: 25px;
+  width: 23%;
+  height: 1px;
+  background: #bbb;
+}
+.timeline-item::before {
+  left: 0;
+}
+.timeline-item::after {
+  right: 0;
+}
+.timeline-item button {
+  border: 0;
+  background: transparent;
+  color: #bfc2c0;
+  font: 35px/1.5 Dosis, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  padding: 0 10px;
+  min-height: 50px;
+}
+.timeline-item button[aria-pressed='true'] {
+  color: #565c5a;
+}
+.timeline-item p {
+  max-width: 220px;
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 24px auto 0;
+  padding: 0 8px;
+  color: #555;
+}
+.contact {
+  min-height: 981px;
+  padding-top: 260px;
+  background: url('contact.jpg') center bottom / 2000px auto no-repeat;
+}
+.contact .contact-copy {
+  width: 50%;
+  margin-left: auto;
+}
+.contact .section-heading {
+  text-align: left;
+}
+.contact .section-heading h2 {
+  display: block;
+  max-width: 505px;
+  padding-left: 0;
+}
+.contact address {
+  font-style: normal;
+  color: #798285;
+  margin-top: 22px;
+  line-height: 2.1;
+}
+.contact .contact-bottom {
+  display: flex;
+  align-items: flex-start;
+  gap: 110px;
+  margin-top: 60px;
+}
+.contact form {
+  width: 385px;
+  max-width: 100%;
+}
+.contact input,
+.contact textarea {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #333;
+  background: transparent;
+  padding: 10px 0;
+  margin-bottom: 25px;
+  color: #202020;
+  border-radius: 0;
+}
+.contact textarea {
+  height: 50px;
+  resize: vertical;
+}
+.contact .send {
+  border: 0;
+  background: transparent;
+  color: #111;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 0 8px 8px 0;
+}
+.contact .form-status {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #333;
+}
+.socials {
+  border-left: 1px solid #111;
+  padding-left: 25px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+}
+.socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+}
+.socials img {
+  max-width: 19px;
+}
+@media (max-width: 1280px) {
+  .nav-links a {
+    font-size: 15px;
+    letter-spacing: 1px;
+  }
+  .discography {
+    min-height: 1650px;
+  }
+  .album .meta {
+    flex-basis: 37%;
+  }
+  .concerts {
+    padding-top: 150px;
+  }
+  .tour-banner {
+    margin-top: 100px;
+  }
+  .compositions {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+  .composition-list {
+    margin-top: 100px;
+  }
+  .composition .composition-copy {
+    padding: 28px;
+  }
+  .composition .composition-footer {
+    gap: 14px;
+  }
+  .track {
+    padding: 26px;
+  }
+  .events .section-heading h2 {
+    font-size: 42px;
+    letter-spacing: 4px;
+  }
+  .contact .contact-bottom {
+    gap: 40px;
+  }
+}
+@media (max-width: 1024px) {
+  body {
+    font-size: 16px;
+  }
+  .hero {
+    min-height: 540px;
+    background-size: auto 100%;
+  }
+  .hero .hero-brand {
+    width: 240px;
+    min-width: 0;
+    top: 24%;
+  }
+  .nav-inner {
+    position: relative;
+    min-height: 60px;
+    justify-content: flex-end;
+  }
+  .menu-toggle {
+    display: block;
+    border: 1px solid #777;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 7px 16px;
+    font: 18px Dosis, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    min-height: 42px;
+  }
+  .nav-links {
+    justify-content: center;
+    gap: 0 22px;
+  }
+  .js .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 310px;
+    max-width: 100%;
+    background: #f5f6f5;
+    padding: 12px 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+  .js .nav-links.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav-links a {
+    font-size: 17px;
+  }
+  .section-heading h2 {
+    font-size: 42px;
+    letter-spacing: 4px;
+  }
+  .section-heading > p {
+    letter-spacing: 1px;
+  }
+  .discography {
+    min-height: 0;
+    padding-top: 85px;
+    padding-bottom: 380px;
+    background-size: auto 650px;
+  }
+  .albums {
+    margin-top: 85px;
+  }
+  .album {
+    gap: 24px;
+  }
+  .album .meta {
+    flex-basis: 28%;
+  }
+  .album p {
+    color: #868b8b;
+  }
+  .concerts {
+    padding-top: 90px;
+  }
+  .tour-banner {
+    margin-top: 80px;
+    min-height: 850px;
+    background-position: 58% bottom;
+  }
+  .tour-banner .tour-copy {
+    padding-top: 170px;
+    max-width: 57%;
+  }
+  .tour-banner .meta {
+    margin-bottom: 40px;
+  }
+  .compositions {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+  .composition-list {
+    margin-top: 75px;
+  }
+  .composition,
+  .composition.reverse {
+    flex-direction: column;
+    margin-bottom: 40px;
+  }
+  .composition .composition-copy,
+  .composition .video-preview {
+    width: 100%;
+  }
+  .composition .composition-copy {
+    padding: 36px;
+  }
+  .composition .composition-copy::after,
+  .composition.reverse .composition-copy::after {
+    top: auto;
+    bottom: -16px;
+    left: 48%;
+    right: auto;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 16px solid #f4f7f7;
+    border-bottom: 0;
+  }
+  .composition .video-preview > img {
+    height: auto;
+  }
+  .composition .composition-footer {
+    justify-content: space-between;
+  }
+  .composition .stats {
+    font-size: 12px;
+  }
+  .tracks {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+  .track {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+  .track p {
+    max-height: none;
+    overflow: visible;
+  }
+  .events {
+    background-position: 42% bottom;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    min-height: 1100px;
+  }
+  .events .events-copy {
+    width: 60%;
+  }
+  .events .section-heading {
+    margin-bottom: 65px;
+  }
+  .events .section-heading h2 {
+    font-size: 36px;
+    white-space: normal;
+  }
+  .history {
+    padding-top: 100px;
+    min-height: 1100px;
+  }
+  .timeline {
+    margin-top: 120px;
+  }
+  .timeline-item::before,
+  .timeline-item::after {
+    width: 12%;
+    top: 22px;
+  }
+  .timeline-item button {
+    font-size: 27px;
+    letter-spacing: 1px;
+  }
+  .contact {
+    padding-top: 150px;
+    padding-bottom: 90px;
+    min-height: 900px;
+    background-position: 40% bottom;
+  }
+  .contact .contact-copy {
+    width: 62%;
+  }
+  .contact .contact-bottom {
+    gap: 25px;
+  }
+  .socials {
+    padding-left: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    max-width: calc(100% - 40px);
+  }
+  h3 {
+    font-size: 21px;
+  }
+  .hero {
+    height: 580px;
+    min-height: 0;
+    background-position: center bottom;
+  }
+  .hero .hero-brand {
+    top: 27%;
+    width: 230px;
+  }
+  .section-heading h2 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    padding: 0 10px;
+  }
+  .section-heading > p {
+    margin-top: 28px;
+    letter-spacing: 0.5px;
+  }
+  .discography {
+    padding-top: 65px;
+    padding-bottom: 260px;
+    background-size: auto 410px;
+  }
+  .albums {
+    margin-top: 60px;
+  }
+  .album {
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 55px;
+  }
+  .album .meta {
+    flex: auto;
+    width: 100%;
+    padding-top: 0;
+  }
+  .album:nth-child(3) .album-play {
+    margin-top: 25px;
+  }
+  .concerts {
+    padding-top: 65px;
+  }
+  .tour-banner {
+    margin-top: 60px;
+    min-height: 900px;
+    background-position: 62% bottom;
+  }
+  .tour-banner .tour-copy {
+    max-width: 100%;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .tour-banner .container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 0 20px;
+  }
+  .tour-banner .meta {
+    max-width: 100%;
+    margin-bottom: 35px;
+  }
+  .compositions {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+  .composition-list {
+    margin-top: 55px;
+  }
+  .composition .composition-copy {
+    padding: 25px 22px;
+  }
+  .composition .meta {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+  .composition h3 {
+    margin-bottom: 22px;
+  }
+  .composition .stats {
+    flex-wrap: wrap;
+  }
+  .composition .video-controls {
+    left: 15px;
+    right: 15px;
+    bottom: 12px;
+    gap: 12px;
+  }
+  .story-slider {
+    min-height: 640px;
+    padding: 70px 40px;
+  }
+  .story-slider h2 {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  .story-slider .slider-arrow {
+    width: 26px;
+    height: 60px;
+    font-size: 20px;
+  }
+  .story-slider .story-note {
+    margin-bottom: 30px;
+  }
+  .story-slider .story-era {
+    margin-top: 30px;
+  }
+  .story-slider .slider-dots {
+    margin-top: 35px;
+  }
+  .tracks {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+  .track {
+    flex-basis: 100%;
+    min-height: 400px;
+    padding: 30px;
+  }
+  .track h3 {
+    font-size: 23px;
+  }
+  .events {
+    padding-top: 65px;
+    padding-bottom: 320px;
+    min-height: 0;
+    background-size: auto 800px;
+    background-position: 25% bottom;
+  }
+  .events .events-copy {
+    width: 100%;
+  }
+  .events .section-heading {
+    margin-bottom: 50px;
+  }
+  .events .section-heading h2 {
+    font-size: 32px;
+  }
+  .event + .event::before {
+    height: 85px;
+  }
+  .history {
+    padding-top: 65px;
+    min-height: 1000px;
+    background-size: auto 850px;
+  }
+  .timeline {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 60px 20px 0;
+    gap: 16px 0;
+  }
+  .timeline-item {
+    flex: 0 0 33.333%;
+  }
+  .timeline-item p {
+    font-size: 13px;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+  }
+  .timeline-item::before,
+  .timeline-item::after {
+    display: none;
+  }
+  .timeline-item button {
+    font-size: 25px;
+    min-height: 48px;
+  }
+  .contact {
+    min-height: 1000px;
+    padding-top: 80px;
+    padding-bottom: 340px;
+    background-size: auto 600px;
+    background-position: 23% bottom;
+  }
+  .contact .contact-copy {
+    width: 100%;
+  }
+  .contact .section-heading h2 {
+    font-size: 36px;
+  }
+  .contact .contact-bottom {
+    margin-top: 40px;
+    gap: 20px;
+  }
+  .contact form {
+    flex: 1;
+    min-width: 0;
+  }
+  .contact input,
+  .contact textarea {
+    font-size: 16px;
+  }
+  .contact .send {
+    min-height: 48px;
+  }
+  .socials {
+    gap: 32px;
+    padding-left: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+@media print {
+  body {
+    font-size: 11pt;
+  }
+  .hero {
+    height: 250px;
+    min-height: 0;
+  }
+  .site-nav,
+  .story-slider,
+  .contact-bottom,
+  .video-controls {
+    display: none;
+  }
+  .discography,
+  .concerts,
+  .compositions,
+  .tracks,
+  .events,
+  .history,
+  .contact {
+    background: none;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    min-height: 0;
+  }
+  .albums,
+  .composition-list,
+  .timeline {
+    margin-top: 30px;
+  }
+  .tour-banner {
+    background: none;
+    min-height: 0;
+    margin-top: 30px;
+  }
+  .tour-banner .tour-copy {
+    padding-top: 0;
+    max-width: 100%;
+  }
+  .album,
+  .composition,
+  .track {
+    break-inside: avoid;
+  }
+  .events .events-copy,
+  .contact .contact-copy {
+    width: 100%;
+  }
+}

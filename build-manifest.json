@@ -1,0 +1,47 @@
+{
+  "compiler": "Less 4.2.2",
+  "math": "always",
+  "variants": {
+    "desktop-css": {
+      "path": "desktop-css.html",
+      "htmlSha256": "75c0339f8ecdabe791e120cc826ced9851fb58c9b3540f5fc9d96f755aa94137",
+      "layout": "desktop",
+      "engine": "css"
+    },
+    "desktop-less": {
+      "path": "desktop-less.html",
+      "htmlSha256": "1853bf4950df6093f6977d7828f509fa87a2a4e7d2b3e98260cc3e7c62fa572f",
+      "layout": "desktop",
+      "engine": "less"
+    },
+    "adaptive-css": {
+      "path": "adaptive-css.html",
+      "htmlSha256": "c466ad0d78a63737fa684e6adb333cffd794f3b0ad81b12effb0e0d6beb88d8c",
+      "layout": "adaptive",
+      "engine": "css"
+    },
+    "adaptive-less": {
+      "path": "adaptive-less.html",
+      "htmlSha256": "cd4fbfe88d47d31ba47b3273796aa69c934b8393b28123f15d2754ea4ecb2fdc",
+      "layout": "adaptive",
+      "engine": "less"
+    }
+  },
+  "assetsShared": true,
+  "imageLoading": "eager in all variants",
+  "generatedAt": "2026-12-03T12:22:30.111Z",
+  "desktop": {
+    "lessBytes": 11832,
+    "cssBytes": 13699,
+    "lessSha256": "09ab05ba8738db6bf66f72de485bdbf038f6bb5ab06304a6f6a2854f245db5bb",
+    "cssSha256": "c221ea42ac309d5593daeec0eb6cabdbd6c58eb068078a7a90b0f5e2a87f1c9e"
+  },
+  "adaptive": {
+    "lessBytes": 18763,
+    "cssBytes": 21516,
+    "lessSha256": "b26a91bb38e1bd6db12038883dd1f3547d3e9d403307289f6982574318529013",
+    "cssSha256": "abdf35eaf7ff8302b9508cffa192b268d1d1ed9160078a25ff970a017f5fd3ab"
+  },
+  "runtimeBytes": 152650,
+  "layout": "flat GitHub Pages package"
+}
